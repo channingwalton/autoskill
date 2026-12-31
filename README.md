@@ -1,4 +1,4 @@
-# autoskill
+#  autoskill
 
 Evolve an agent skill against a fixed task suite — [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
 applied to skill files instead of `train.py`.
@@ -233,4 +233,4 @@ rather than recording garbage verdicts.
 - `check-tasks` proves every oracle fails on the pristine fixture and passes on
   the reference solution.
 - The cost term and λ length penalty push against ritual and bloat; the holdout
-  gate pushes against memorising the optimise set.
+  gate pushes against memorising the optimise set. 
